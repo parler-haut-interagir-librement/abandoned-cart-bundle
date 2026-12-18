@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=fc8dc31076ac99ad691b8f3bd25fe5b7bd76d3b0aaa297c2a1afc63a81dcac48 -->
+<!-- phil-dev source-sha256=3a363f7eac3cd83e119e2fa9cee37e67048e971ccf8647d5aab3a79fbc057058 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,24 @@
 Tous les changements notables de `phil/abandoned-cart-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-18
+
+### Modifié
+
+- Exige `phil/ddd-bundle` 0.5 et `phil/ddd` 0.1, le vocabulaire commun des bundles qui ont une couche Domain.
+  `InvalidAbandonedCart` implémente `Phil\Ddd\Exception\DomainError` : une application l'attrape avec les autres erreurs
+  du domaine d'un seul `catch` ; `ReminderNotSent`, l'échec d'un expéditeur, n'est pas une erreur du domaine et reste
+  tel quel.
+- Les dépendances de développement prennent `phil/notifications-bundle` 0.7, la version mineure publiée le 2026-12-16,
+  et aucune plus ancienne.
+- Exige `phil/commerce-bundle` 0.6, la version mineure qui sort avec lui, et aucune plus ancienne.
+
+### Sécurité
+
+- Refuse `symfony/routing` avant la 8.2.2 quand il est installé : le paquet s'en sert à l'exécution quand l'application
+  l'a, et les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions antérieures, qui ne sont
+  plus acceptées. Les avis corrigés : `symfony/routing` `CVE-2026-149619`, `CVE-2026-149620` et `CVE-2026-149621`.
 
 ## 0.1.1-alpha - 2026-12-16
 

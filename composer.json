@@ -25,7 +25,9 @@
         "ext-mbstring": "*",
         "doctrine/dbal": "^4.6",
         "doctrine/orm": "^3.8",
-        "phil/commerce-bundle": "^0.5.8@dev",
+        "phil/commerce-bundle": "^0.6@dev",
+        "phil/ddd": "^0.1@dev",
+        "phil/ddd-bundle": "^0.5@dev",
         "psr/clock": "^1.0",
         "symfony/config": "^8.2",
         "symfony/console": "^8.2",
@@ -34,7 +36,7 @@
     },
     "require-dev": {
         "phil/money": "^0.2@dev",
-        "phil/notifications-bundle": "^0.5@dev || ^0.6@dev",
+        "phil/notifications-bundle": "^0.7@dev",
         "phil/privacy-bundle": "^0.6@dev",
         "phpunit/phpunit": "^13.4",
         "symfony/clock": "^8.2",
@@ -43,6 +45,9 @@
         "symfony/translation": "^8.2",
         "symfony/translation-contracts": "^3.8",
         "symfony/uid": "^8.2"
+    },
+    "conflict": {
+        "symfony/routing": "<8.2.2"
     },
     "suggest": {
         "phil/notifications-bundle": "To send the reminders by its email channel, through Symfony Mailer",

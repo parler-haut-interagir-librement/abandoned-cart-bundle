@@ -6,6 +6,24 @@ All notable changes to `phil/abandoned-cart-bundle` will be documented in this f
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-18
+
+### Changed
+
+- Requires `phil/ddd-bundle` 0.5 and `phil/ddd` 0.1, the shared vocabulary of the bundles with a Domain layer.
+  `InvalidAbandonedCart` implements `Phil\Ddd\Exception\DomainError`: an application catches it with the other errors of
+  the domain in a single `catch`; `ReminderNotSent`, the failure of a sender, is not an error of the domain and stays as
+  it was.
+- The development requirements take `phil/notifications-bundle` 0.7, the minor version published on 2026-12-16, and no
+  earlier one.
+- Requires `phil/commerce-bundle` 0.6, the minor version released with it, and no earlier one.
+
+### Security
+
+- Refuses `symfony/routing` before 8.2.2 when installed: the package runs it when the application has it, and the
+  security releases of Symfony of 2026-12-16 fix the advisories on the earlier versions, which are no longer accepted.
+  The advisories fixed: `symfony/routing` `CVE-2026-149619`, `CVE-2026-149620` and `CVE-2026-149621`.
+
 ## 0.1.1-alpha - 2026-12-16
 
 ### Changed

@@ -1,5 +1,7 @@
 # phil/abandoned-cart-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/abandoned-cart-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/abandoned-cart-bundle)
+
 **One reminder of a cart left behind, sent only to a customer who expressly asked for it.**
 
 phil/abandoned-cart-bundle watches the carts of `phil/commerce-bundle` whose customer gave an email address and agreed
@@ -96,8 +98,11 @@ Then turn on `notifications` with the routes of the two links, or alias
 
 ## Requirements
 
-PHP 8.5 or later with `ext-filter` and `ext-mbstring`, Symfony 8.2 with `symfony/lock`, `phil/commerce-bundle`,
+PHP 8.5 or later with `ext-filter` and `ext-mbstring`, Symfony 8.2.2 with `symfony/lock`, `phil/commerce-bundle`,
 Doctrine DBAL and ORM.
+
+The bundle also requires `phil/ddd-bundle` 0.5, the shared vocabulary of the bundles with a Domain layer, which brings
+`phil/ddd`.
 
 ## Contributing
 
