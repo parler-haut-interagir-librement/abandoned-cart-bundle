@@ -6,6 +6,13 @@ All notable changes to `phil/abandoned-cart-bundle` will be documented in this f
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-22
+
+### Fixed
+
+- The delay before a reminder and the time to reopen a cart last the time set around a change of time, when the clock
+  runs in a timezone that has one: it was an hour off.
+
 ## 0.1.2-alpha - 2026-12-18
 
 ### Changed

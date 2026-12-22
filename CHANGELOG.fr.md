@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3a363f7eac3cd83e119e2fa9cee37e67048e971ccf8647d5aab3a79fbc057058 -->
+<!-- phil-dev source-sha256=21e802448515472cbe9782cb1004854e54656a48187febb9bee95f05445f16f6 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/abandoned-cart-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-22
+
+### Corrigé
+
+- Le délai avant un rappel et le temps pour rouvrir un panier durent le temps prévu autour d'un changement d'heure,
+  quand l'horloge est dans un fuseau qui en a un : l'écart était d'une heure.
 
 ## 0.1.2-alpha - 2026-12-18
 
