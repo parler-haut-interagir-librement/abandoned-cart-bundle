@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=5cb2080228363be1bca006b8e1b8e5e7e83bd9e2aeae92271023a007e5fb62c1 -->
+<!-- phil-dev source-sha256=eb2462667b81e149f376415f7faf042b94212ec7ad7c3dd249c75adf0224e7dc -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,23 @@
 Tous les changements notables de `phil/abandoned-cart-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-29
+
+### Sécurité
+
+- Un retrait met fin à tous les paniers ouverts de l'adresse, même si un nouveau consentement est donné avant le
+  balayage suivant : ces paniers recevaient un rappel.
+- Demande `phil/commerce-bundle` 0.8, et n'accepte plus les versions antérieures, où MySQL et MariaDB prenaient l'une pour
+  l'autre deux commandes dont les numéros diffèrent par la casse. Exécutez sa migration sur MySQL et MariaDB.
+- Refuse `phil/notifications-bundle` avant la 0.9.0-alpha, sa dernière version de sécurité, quand il est installé ;
+  les versions antérieures ne sont plus acceptées.
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/notifications-bundle` 0.9, la version mineure qui sort avec lui, et
+  aucune plus ancienne.
+- Accepte `phil/ddd-bundle` 0.6, la version mineure qu'ouvre sa branche principale, ainsi que 0.5.
 
 ## 0.1.4-alpha - 2026-12-26
 
