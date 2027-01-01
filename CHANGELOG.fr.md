@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=eb2462667b81e149f376415f7faf042b94212ec7ad7c3dd249c75adf0224e7dc -->
+<!-- phil-dev source-sha256=163358b77b1a2d1841b575020866923539709a26518dd8160dd7156955c76ecf -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `phil/abandoned-cart-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.6-alpha - 2027-01-01
+
+### Modifié
+
+- Accepte `phil/ddd-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.5 et 0.6.
+- Accepte `phil/commerce-bundle` 0.9, la version mineure qu'ouvre sa branche principale, ainsi que 0.8.
+- Les dépendances de développement acceptent `phil/notifications-bundle` 0.10, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.9.
 
 ## 0.1.5-alpha - 2026-12-29
 
